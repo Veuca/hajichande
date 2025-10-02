@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title> </title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="appbar">
+    <div class="left">
+      <div class="status">
+        <span class="dot"></span>
+        <span id="lastUpdated">—</span>
+      </div>
+      <div class="timebox">
+        <span id="irTime">--:--:--</span>
+        <small id="irDate">—</small>
+      </div>
+    </div>
+
+    <h1 class="brand">Chand?!</h1>
+
+    <div class="seg">
+      <button class="seg-btn active" data-target="#cryptoSection"> </button>
+      <button class="seg-btn" data-target="#fxSection"></button>
+      <button class="seg-btn" data-target="#goldSection">  </button>
+    </div>
+  </header>
+
+  <!-- CRYPTO -->
+  <section id="cryptoSection" class="section active">
+    <div class="row between">
+      <h2> </h2>
+      <div class="row" style="gap:10px">
+        <div class="unit-toggle">
+          <label class="switch">
+            <input id="unitToggle" type="checkbox" />
+            <span class="slider"></span>
+          </label>
+          <span id="unitLabel">USD</span>
+        </div>
+        <button id="themeToggle" class="icon-btn" title=" /"></button>
+      </div>
+    </div>
+
+    <!-- Search bar -->
+    <div class="searchbar">
+      <input id="searchInput" type="text" placeholder="    ( sol  solana)..." />
+      <button id="searchBtn"></button>
+    </div>
+
+    <div id="cryptoGrid" class="grid"></div>
+  </section>
+
+  <!-- FX (Currencies only) -->
+  <section id="fxSection" class="section">
+    <div class="row between"><h2></h2></div>
+    <div id="fxGrid" class="grid"></div>
+  </section>
+
+  <!-- GOLD / COINS -->
+  <section id="goldSection" class="section">
+    <div class="row between"><h2>  </h2></div>
+    <div id="goldGrid" class="grid"></div>
+  </section>
+
+  <footer class="tabbar">
+    <button id="refreshBtn" title=""></button>
+  </footer>
+
+  <!-- About -->
+  <div class="about">
+       <a href="https://t.me/Veuca" target="_blank">@Veuca</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
